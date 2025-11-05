@@ -1,0 +1,8 @@
+This product is applicable to Windows 10 21H2 to Windows 11 24H2 full version.
+This software only Intel CPU.
+Please download the NVIDIA control panel before use. And uninstall the anti-cheat pre-start. Other programs will be executed automatically.
+You can start happy journey after restarting is completed.
+If there are any problems, please contact the agent (the agent only handles errors and compatibility issues with the key).
+You do need to worry about the machine code problem, the program will automatically execute the machine code removal program.
+If there is a disabled issue, please stop using and wait for the update
+【The Assistone development team wishes you a pleasant gaming experience】
